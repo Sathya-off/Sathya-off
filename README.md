@@ -80,13 +80,15 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
 </table>
 
 
-<div align="center">
 
+<div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sathya-off&bg_color=0A101F&color=22D3EE&line=A78BFA&point=10B981&area=true&hide_border=true"
-    width="96%"
-    alt="Sathya's GitHub Contribution Graph"
+    src="https://raw.githubusercontent.com/sathya-off/sathya-off/output/contribution-fx-circuit-dark.svg"
+    width="100%"
+    alt="Sathya's Circuit Dark GitHub Contribution Graph"
   />
+</div>
+
 
 <div align="center">
   <img
