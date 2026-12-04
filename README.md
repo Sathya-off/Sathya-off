@@ -81,6 +81,8 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
 
 
 
+
+
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/sathya-off/sathya-off/output/contribution-fx-circuit-dark.svg"
@@ -90,13 +92,7 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
 </div>
 
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/sathya-off/sathya-off/output/circuit-dark.svg"
-    width="100%"
-    alt="Sathya's Animated GitHub Contribution Graph"
-  />
-</div>
+
 
 
 
