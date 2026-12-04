@@ -88,6 +88,12 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
     alt="Sathya's GitHub Contribution Graph"
   />
 
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/sathya-off/sathya-off/output/circuit-dark.svg"
+    width="100%"
+    alt="Sathya's Animated GitHub Contribution Graph"
+  />
 </div>
 
 
