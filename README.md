@@ -126,10 +126,10 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
 
 
 
-<p align="center">
+<div align="center">
   <img
+    src="assets/sathya-3d-divider.png"
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:080D19,35:22D3EE,70:77869C,100:A78BFA"
-    alt="3D Metallic Cyan Purple Footer"
+    alt="3D Metallic Neon Divider"
   />
-</p>
+</div>
