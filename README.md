@@ -1,4 +1,4 @@
-<div align="center">
+ m <div align="center">
   <img
     src="https://raw.githubusercontent.com/sathya-off/sathya-off/main/assets/sathya-banner.svg"
     width="100%"
@@ -125,37 +125,3 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
 </p>
 
 
-<div align="center">
-  <svg width="100%" height="100" viewBox="0 0 1200 100"
-       xmlns="http://www.w3.org/2000/svg">
-
-    <defs>
-      <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stop-color="#22D3EE"/>
-        <stop offset="50%" stop-color="#E2E8F0"/>
-        <stop offset="100%" stop-color="#A78BFA"/>
-      </linearGradient>
-
-      <filter id="glow">
-        <feGaussianBlur stdDeviation="4" result="blur"/>
-        <feMerge>
-          <feMergeNode in="blur"/>
-          <feMergeNode in="SourceGraphic"/>
-        </feMerge>
-      </filter>
-    </defs>
-
-    <rect x="20" y="35" width="1160" height="3"
-          fill="url(#metal)" filter="url(#glow)"/>
-
-    <path d="M20 50 L180 50 L220 25 L980 25 L1020 50 L1180 50"
-          fill="none" stroke="url(#metal)" stroke-width="5"
-          filter="url(#glow)"/>
-
-    <path d="M20 65 L180 65 L220 85 L980 85 L1020 65 L1180 65"
-          fill="none" stroke="url(#metal)" stroke-width="2"/>
-
-    <circle cx="220" cy="25" r="5" fill="#22D3EE"/>
-    <circle cx="980" cy="25" r="5" fill="#A78BFA"/>
-  </svg>
-</div>
