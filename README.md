@@ -1,4 +1,4 @@
- m <div align="center">
+  <div align="center">
   <img
     src="https://raw.githubusercontent.com/sathya-off/sathya-off/main/assets/sathya-banner.svg"
     width="100%"
@@ -124,4 +124,12 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
   <b>— Albert Einstein</b>
 </p>
 
+
+<p align="center">
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:080D19,35:22D3EE,70:77869C,100:A78BFA"
+    alt="3D Metallic Footer"
+  />
+</p>
 
