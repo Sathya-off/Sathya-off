@@ -127,5 +127,9 @@ I'm **Sathya R G**, a final-year **B.E. Electronics & Communication Engineering*
 
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=gradient&customColorList=12,20,24,30"/>
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:080D19,35:22D3EE,70:77869C,100:A78BFA"
+    alt="3D Metallic Cyan Purple Footer"
+  />
 </p>
