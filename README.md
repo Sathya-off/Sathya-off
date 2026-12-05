@@ -1,6 +1,10 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=195&text=Sathya%20R&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Full%20Stack%20Developer%20|%20AI%20Explorer%20|%20Open%20Source&descSize=19&descAlignY=58&color=gradient&customColorList=12,20,24,30"/>
-</p>
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/sathya-off/sathya-off/main/assets/sathya-banner.svg"
+    width="100%"
+    alt="Sathya R - 3D Metallic Banner"
+  />
+</div>
 
 <h1>Hello Folks! 👋</h1>
 ────────────────────────────────────────────
